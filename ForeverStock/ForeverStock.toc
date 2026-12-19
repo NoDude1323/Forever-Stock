@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Forever Stock
+## Notes: Charakterübergreifende Lagerbewertung mit Auctionator und Alts Forever.
+## Author: Alvan
+## Version: 0.2.1
+## Dependencies: Auctionator, AltsForever
+Core.lua
+UI.lua
